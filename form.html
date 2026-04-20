@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Formulir Pendaftaran Anggota</title>
+    <link rel="stylesheet" href="form.css" />
+  </head>
+  <body>
+    <form>
+      <fieldset>
+        <legend>Formulir Pendaftaran</legend>
+        <p>Nama: <input type="text" name="nama" style="width: 90%" /></p>
+        <p>Email: <input type="text" name="Email" style="width: 90%" /></p>
+
+        <p>
+          Bidang Minat:
+          <select name="Bidang Minat">
+            <option>Programmer</option>
+            <option>UI/UX</option>
+            <option>Cyber Security</option>
+          </select>
+        </p>
+
+        <p>
+          Alasan Join Komunitas Kami:<br />
+          <textarea
+            rows="5"
+            style="width: 95%"
+            placeholder="Tulis jawaban Anda..."
+          ></textarea>
+        </p>
+
+        <input type="submit" value="Submit" />
+          <button onclick="tampilkanPesan()" class="btn-action">
+      </fieldset>
+      <a href="index.html" class="back">Home</a>
+    </form>
+  </body>
+</html>
